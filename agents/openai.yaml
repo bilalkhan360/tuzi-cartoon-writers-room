@@ -1,0 +1,4 @@
+interface:
+  display_name: "TUZI Cartoon Writers' Room"
+  short_description: "Write funnier character-driven TUZI cartoons"
+  default_prompt: "Use $tuzi-cartoon-writers-room to pitch five original TUZI cartoon episodes with funny visual payoffs."
